@@ -1,0 +1,247 @@
+[
+  {
+    "id": 1,
+    "question": "What is the value of the digit 7 in the number 4,738?",
+    "options": { "A": "70", "B": "700", "C": "7,000", "D": "7" },
+    "correctOption": "B",
+    "topic": "Place Value"
+  },
+  {
+    "id": 2,
+    "question": "A box has 24 pencils. Three-eighths of the pencils are blue. How many blue pencils are there?",
+    "options": { "A": "6", "B": "8", "C": "12", "D": "9" },
+    "correctOption": "D",
+    "topic": "Fractions"
+  },
+  {
+    "id": 3,
+    "question": "What is 0.75 + 1.6?",
+    "options": { "A": "2.35", "B": "2.25", "C": "2.15", "D": "3.25" },
+    "correctOption": "A",
+    "topic": "Decimals"
+  },
+  {
+    "id": 4,
+    "question": "A movie starts at 2:35 pm and lasts 1 hour 45 minutes. What time does it finish?",
+    "options": { "A": "4:10 pm", "B": "4:30 pm", "C": "4:20 pm", "D": "5:20 pm" },
+    "correctOption": "C",
+    "topic": "Time"
+  },
+  {
+    "id": 5,
+    "question": "A rectangle has length 9 cm and width 4 cm. What is its perimeter?",
+    "options": { "A": "24 cm", "B": "26 cm", "C": "22 cm", "D": "28 cm" },
+    "correctOption": "B",
+    "topic": "Geometry"
+  },
+  {
+    "id": 6,
+    "question": "In a jar, the ratio of red marbles to green marbles is 3:5. If there are 40 marbles in total, how many are red?",
+    "options": { "A": "15", "B": "10", "C": "12", "D": "25" },
+    "correctOption": "A",
+    "topic": "Ratio"
+  },
+  {
+    "id": 7,
+    "question": "The average of five numbers is 14. Four of the numbers are 12, 15, 18 and 13. What is the fifth number?",
+    "options": { "A": "10", "B": "11", "C": "13", "D": "12" },
+    "correctOption": "D",
+    "topic": "Statistics"
+  },
+  {
+    "id": 8,
+    "question": "A bag has 5 red, 3 blue and 2 green counters. One counter is chosen at random. What is the probability that it is not red?",
+    "options": { "A": "1/5", "B": "3/5", "C": "1/2", "D": "4/5" },
+    "correctOption": "C",
+    "topic": "Probability"
+  },
+  {
+    "id": 9,
+    "question": "Find the next number in the pattern: 3, 8, 15, 24, 35, ...",
+    "options": { "A": "47", "B": "48", "C": "49", "D": "46" },
+    "correctOption": "B",
+    "topic": "Patterns"
+  },
+  {
+    "id": 10,
+    "question": "What is 25% of 64?",
+    "options": { "A": "16", "B": "8", "C": "12", "D": "24" },
+    "correctOption": "A",
+    "topic": "Percentages"
+  },
+  {
+    "id": 11,
+    "question": "What is 3/4 − 2/5?",
+    "options": { "A": "9/20", "B": "11/20", "C": "7/20", "D": "1/20" },
+    "correctOption": "C",
+    "topic": "Fractions"
+  },
+  {
+    "id": 12,
+    "question": "A bottle contains 2.5 L of juice. Another 750 mL is added. What is the total amount in millilitres?",
+    "options": { "A": "2750 mL", "B": "3000 mL", "C": "3500 mL", "D": "3250 mL" },
+    "correctOption": "D",
+    "topic": "Measurement"
+  },
+  {
+    "id": 13,
+    "question": "A rectangle is 12 cm by 9 cm. A 3 cm by 3 cm square is cut from one corner. What is the area left?",
+    "options": { "A": "96 cm²", "B": "99 cm²", "C": "102 cm²", "D": "93 cm²" },
+    "correctOption": "B",
+    "topic": "Area"
+  },
+  {
+    "id": 14,
+    "question": "Two angles in a triangle are 48° and 67°. What is the third angle?",
+    "options": { "A": "65°", "B": "60°", "C": "75°", "D": "55°" },
+    "correctOption": "A",
+    "topic": "Geometry"
+  },
+  {
+    "id": 15,
+    "question": "What is the smallest number greater than 50 that is a multiple of both 6 and 8?",
+    "options": { "A": "56", "B": "60", "C": "64", "D": "72" },
+    "correctOption": "D",
+    "topic": "Number Theory"
+  },
+  {
+    "id": 16,
+    "question": "A jacket costs $80. It is discounted by 15%. What is the sale price?",
+    "options": { "A": "$66", "B": "$72", "C": "$68", "D": "$64" },
+    "correctOption": "C",
+    "topic": "Percentages"
+  },
+  {
+    "id": 17,
+    "question": "A cyclist travels 18 km in 1.5 hours. What is the average speed?",
+    "options": { "A": "10 km/h", "B": "12 km/h", "C": "15 km/h", "D": "9 km/h" },
+    "correctOption": "B",
+    "topic": "Speed"
+  },
+  {
+    "id": 18,
+    "question": "Flour and sugar are mixed in the ratio 5:2. If 350 g of flour is used, how much sugar is needed?",
+    "options": { "A": "140 g", "B": "130 g", "C": "150 g", "D": "120 g" },
+    "correctOption": "A",
+    "topic": "Ratio"
+  },
+  {
+    "id": 19,
+    "question": "The temperatures (°C) over five days are 23, 27, 25, 30, 26. What is the median temperature?",
+    "options": { "A": "27", "B": "28", "C": "25", "D": "26" },
+    "correctOption": "D",
+    "topic": "Statistics"
+  },
+  {
+    "id": 20,
+    "question": "Twice a number plus 7 equals 31. What is the number?",
+    "options": { "A": "10", "B": "14", "C": "12", "D": "17" },
+    "correctOption": "C",
+    "topic": "Algebra"
+  },
+  {
+    "id": 21,
+    "question": "Point P is at (3, −2). It moves 4 units right and 5 units up. What are the new coordinates?",
+    "options": { "A": "(7, −3)", "B": "(7, 3)", "C": "(−1, 3)", "D": "(8, 2)" },
+    "correctOption": "B",
+    "topic": "Coordinate Geometry"
+  },
+  {
+    "id": 22,
+    "question": "A spinner has equal sections labeled 1, 2, 3 and 4. It is spun twice. What is the probability that the sum is greater than 5?",
+    "options": { "A": "3/8", "B": "1/2", "C": "5/16", "D": "1/4" },
+    "correctOption": "A",
+    "topic": "Probability"
+  },
+  {
+    "id": 23,
+    "question": "A farmer sells 1/3 of her oranges in the morning and then 1/4 of the remaining oranges in the afternoon. She has 90 oranges left. How many oranges did she have at the start?",
+    "options": { "A": "120", "B": "150", "C": "180", "D": "240" },
+    "correctOption": "C",
+    "topic": "Fractions"
+  },
+  {
+    "id": 24,
+    "question": "A rectangular prism has length 8 cm, width 5 cm and height 3 cm. What is its volume?",
+    "options": { "A": "96 cm³", "B": "110 cm³", "C": "135 cm³", "D": "120 cm³" },
+    "correctOption": "D",
+    "topic": "Volume"
+  },
+  {
+    "id": 25,
+    "question": "A sequence starts at 7. Each next term is found by multiplying by 2, then subtracting 1. What is the 5th term?",
+    "options": { "A": "89", "B": "97", "C": "105", "D": "81" },
+    "correctOption": "B",
+    "topic": "Patterns"
+  },
+  {
+    "id": 26,
+    "question": "How many different 3-digit numbers can be made using 1, 2, 3 and 4 without repeating a digit?",
+    "options": { "A": "24", "B": "16", "C": "32", "D": "12" },
+    "correctOption": "A",
+    "topic": "Combinatorics"
+  },
+  {
+    "id": 27,
+    "question": "In a class, the ratio of boys to girls is 4:5. Then 6 more boys join, and the ratio becomes 1:1. How many students were in the class originally?",
+    "options": { "A": "45", "B": "48", "C": "50", "D": "54" },
+    "correctOption": "D",
+    "topic": "Ratio"
+  },
+  {
+    "id": 28,
+    "question": "A clock gains 6 minutes every hour. At 8:00 am it is correct. What is the real time when the clock shows 12:24 pm?",
+    "options": { "A": "11:54 am", "B": "12:12 pm", "C": "12:00 pm", "D": "12:24 pm" },
+    "correctOption": "C",
+    "topic": "Time"
+  },
+  {
+    "id": 29,
+    "question": "How many multiples of 4 from 1 to 200 are not multiples of 6?",
+    "options": { "A": "32", "B": "34", "C": "36", "D": "30" },
+    "correctOption": "B",
+    "topic": "Number Theory"
+  },
+  {
+    "id": 30,
+    "question": "3 apples and 2 bananas cost $19. 2 apples and 1 banana cost $12. What is the cost of 1 banana?",
+    "options": { "A": "$2", "B": "$1", "C": "$3", "D": "$4" },
+    "correctOption": "A",
+    "topic": "Algebra"
+  },
+  {
+    "id": 31,
+    "question": "A circle of radius 7 cm is drawn inside a square of side 14 cm. Using π = 22/7, what is the area inside the square but outside the circle?",
+    "options": { "A": "32 cm²", "B": "52 cm²", "C": "62 cm²", "D": "42 cm²" },
+    "correctOption": "D",
+    "topic": "Area"
+  },
+  {
+    "id": 32,
+    "question": "A bag has 4 red, 3 blue and 2 green marbles. Two marbles are chosen without replacement. What is the probability that both marbles are the same color?",
+    "options": { "A": "1/6", "B": "2/9", "C": "5/18", "D": "7/18" },
+    "correctOption": "C",
+    "topic": "Probability"
+  },
+  {
+    "id": 33,
+    "question": "The nth term of a pattern is n(n + 1). Which term equals 132?",
+    "options": { "A": "10th", "B": "11th", "C": "12th", "D": "13th" },
+    "correctOption": "B",
+    "topic": "Patterns"
+  },
+  {
+    "id": 34,
+    "question": "Sydney is 3 hours ahead of Perth. A flight leaves Perth at 8:35 am and takes 4 hours 50 minutes. What is the local arrival time in Sydney?",
+    "options": { "A": "4:25 pm", "B": "3:25 pm", "C": "5:15 pm", "D": "5:25 pm" },
+    "correctOption": "A",
+    "topic": "Time"
+  },
+  {
+    "id": 35,
+    "question": "A 3-digit number has these properties:\n- If its digits are reversed, the new number is 297 less than the original number.\n- The tens digit is 2 more than the ones digit.\n- The sum of the digits is 17.\nWhat is the original number?",
+    "options": { "A": "746", "B": "674", "C": "476", "D": "764" },
+    "correctOption": "D",
+    "topic": "Number Theory"
+  }
+]
